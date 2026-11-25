@@ -40,4 +40,4 @@ The businesses at the top of the Coeur d'Alene map usually got there over time, 
 
 ## What we'd do for a Coeur d'Alene or Hayden business
 
-We'd fill out your Google profile completely, add photos and services, set up Bing and Apple Maps, and build a site with a page for each main service. Then we'd give you a simple way to collect reviews and a monthly report showing calls and searches. Call or text (986) 285-6934 to see a draft before you decide.
+We'd fill out your Google profile completely, add photos and services, set up Bing and Apple Maps, and build a site with a page for each main service. Then we'd give you a simple way to collect reviews and a monthly report showing calls and searches. Call or text (208) 830-7722 to see a draft before you decide.

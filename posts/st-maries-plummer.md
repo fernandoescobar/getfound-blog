@@ -39,4 +39,4 @@ In a county where few businesses have set up their listings, a business that doe
 
 ## What we'd do for a Benewah County business
 
-We'd set up or fix your Google, Bing and Apple listings with the right hours, phone and service area, and build a one-page site that phones and AI tools can read. Then we'd give you a review link and card so happy customers can help. Call or text (986) 285-6934 to see a draft first.
+We'd set up or fix your Google, Bing and Apple listings with the right hours, phone and service area, and build a one-page site that phones and AI tools can read. Then we'd give you a review link and card so happy customers can help. Call or text (208) 830-7722 to see a draft first.

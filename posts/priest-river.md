@@ -38,4 +38,4 @@ Google gets the attention, but Bing and Apple Maps are free and quick to claim. 
 
 ## What we'd do for a Priest River business
 
-We'd build a service area that covers both sides of the state line and the lake, write your listing in the words cabin owners search with, and put up a one-page site that phones, Google and ChatGPT can read. Most of our clients are live in about a week. Call or text (986) 285-6934.
+We'd build a service area that covers both sides of the state line and the lake, write your listing in the words cabin owners search with, and put up a one-page site that phones, Google and ChatGPT can read. Most of our clients are live in about a week. Call or text (208) 830-7722.

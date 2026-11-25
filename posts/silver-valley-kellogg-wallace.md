@@ -38,4 +38,4 @@ Many visitors use iPhones, which open Apple Maps by default. Claiming your free 
 
 ## What we'd do for a Silver Valley business
 
-We'd set up your Google, Bing and Apple listings with a valley-wide service area and seasonal hours, add photos, and build a simple site that visitors and AI tools can read. It's live in about a week. Call or text (986) 285-6934 to see a draft first.
+We'd set up your Google, Bing and Apple listings with a valley-wide service area and seasonal hours, add photos, and build a simple site that visitors and AI tools can read. It's live in about a week. Call or text (208) 830-7722 to see a draft first.

@@ -35,4 +35,4 @@ Google gets most searches, but not all of them. Many Windows computers search wi
 
 ## What we'd do for a Post Falls or Rathdrum business
 
-We'd set up your listings everywhere that matters with a service area that reflects where you actually work, build a site with a page for each service, and give you a review link and card for new customers. Most clients are live in about a week. Call or text (986) 285-6934.
+We'd set up your listings everywhere that matters with a service area that reflects where you actually work, build a site with a page for each service, and give you a review link and card for new customers. Most clients are live in about a week. Call or text (208) 830-7722.

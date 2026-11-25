@@ -41,4 +41,4 @@ More people now ask ChatGPT or Google's AI answers questions like "who can fix a
 
 ## What we'd do for a Bonners Ferry business
 
-We'd set up or clean up your Google, Bing and Apple listings with a proper Boundary County service area, build a simple one-page site, and give you a review link and card to hand to customers. It's live in about a week. Call or text (986) 285-6934 to see a draft first.
+We'd set up or clean up your Google, Bing and Apple listings with a proper Boundary County service area, build a simple one-page site, and give you a review link and card to hand to customers. It's live in about a week. Call or text (208) 830-7722 to see a draft first.

@@ -41,4 +41,4 @@ To a customer, Sandpoint and Ponderay are the same place. The stores along Highw
 
 ## What we'd do for a Sandpoint business
 
-Our Basic package covers all five of those for a home or solo business, live in about a week. If you'd like to see what your listing could look like before deciding anything, call or text us at (986) 285-6934.
+Our Basic package covers all five of those for a home or solo business, live in about a week. If you'd like to see what your listing could look like before deciding anything, call or text us at (208) 830-7722.
